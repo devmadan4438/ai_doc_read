@@ -1,0 +1,6 @@
+Step 1: pip install fastapi uvicorn python-multipart langchain langchain-community langchain-openai faiss-cpu pypdf python-docx sentence-transformers==2.7.0
+Step 2: uvicorn app.main:app --reload
+OR
+uvicorn app.main:app --reload
+OR
+python -m app.main

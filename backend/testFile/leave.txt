@@ -1,0 +1,10 @@
+CORUIER FLOW
+======================= 
+1. Create order api 
+2. stay on bottomsheet to confirm delivery & Listen event ("BOOKING_ACCEPTED") 
+3. Rider will accept order
+4. once u got event for BOOKING_ACCEPTED , then call order detail api to get full details on second popup(let me know if any info required further)
+5. Rider will reach at pickup location and ask for OTP to start order
+6. At droping point: Rider will ask for OTP, once he validate OTP. Order status become READY_TOCOMPLETE
+7. READY_TOCOMPLETE after this call payment api to complete the order
+8. added 2 api's inside to pick and drop the courier
